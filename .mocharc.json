@@ -1,0 +1,10 @@
+{
+  "timeout": 60000,
+  "recursive": true,
+  "spec": ["tests/**/*.test.ts"],
+  "reporter": "allure-mocha",
+  "reporterOptions": {
+    "resultsDir": "allure-results"
+  }
+}
+
